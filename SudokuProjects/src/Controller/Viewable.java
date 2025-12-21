@@ -1,6 +1,6 @@
 package Controller;
 
-import model.*;
+import Model.*;
 
 import java.io.IOException;
 
@@ -29,6 +29,5 @@ public interface Viewable {
     void saveCurrentState(Game game) throws IOException;
 
     Game loadIncompleteGame() throws IOException, SolutionInvalidException;
-
 
 }

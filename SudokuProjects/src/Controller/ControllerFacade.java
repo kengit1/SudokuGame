@@ -1,7 +1,7 @@
 package Controller;
 
-import model.*;
-import model.SudokuSolver;
+import Model.*;
+import Model.SudokuSolver;
 
 import java.io.IOException;
 import java.util.List;

@@ -1,7 +1,7 @@
-package view;
+package View;
 
-import model.NotFoundException;
-import model.SolutionInvalidException;
+import Model.NotFoundException;
+import Model.SolutionInvalidException;
 
 import java.io.IOException;
 

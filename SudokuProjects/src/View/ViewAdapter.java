@@ -1,8 +1,8 @@
-package view;
+package View;
 
-import controller.Viewable;
-import controller.ControllerFacade; // The concrete implementation
-import model.*;
+import Controller.Viewable;
+import Controller.ControllerFacade; // The concrete implementation
+import Model.*;
 
 import java.io.IOException;
 
